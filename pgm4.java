@@ -1,4 +1,4 @@
-package p1;
+package OOPs;
 
 public class pgm4 {
     public static void main(String[] args) {

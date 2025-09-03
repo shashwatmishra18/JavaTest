@@ -1,4 +1,4 @@
-package p1;
+package OOPs;
 
 public class cs4 {
     String name;

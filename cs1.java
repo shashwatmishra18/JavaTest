@@ -1,4 +1,4 @@
-package p1;
+package OOPs;
 
 public class cs1 {
     final public static void main(String[] args) {

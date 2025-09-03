@@ -1,4 +1,4 @@
-package p1;
+package OOPs;
 import java.util.Scanner;
 
 public class cs2 {
